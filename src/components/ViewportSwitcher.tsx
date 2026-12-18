@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 
-export type ViewportPreset = 'live' | 1440 | 1024 | 768 | 390;
+export type ViewportPreset = 'live' | 390;
 
 interface ViewportSwitcherProps {
   preset: ViewportPreset;
@@ -8,11 +8,8 @@ interface ViewportSwitcherProps {
 }
 
 const PRESETS: { id: ViewportPreset; label: string }[] = [
-  { id: 'live', label: 'Full' },
-  { id: 1440, label: '1440' },
-  { id: 1024, label: '1024' },
-  { id: 768, label: '768' },
-  { id: 390, label: '390' },
+  { id: 'live', label: 'Desktop' },
+  { id: 390, label: 'Mobile' },
 ];
 
 export function ViewportSwitcher({
@@ -33,7 +30,7 @@ export function ViewportSwitcher({
             type="button"
             aria-pressed={active}
             onClick={() => onChange(item.id)}
-            className={`px-2.5 py-1.5 font-sans font-medium text-[12px] tracking-[0.06em] tabular-nums transition-colors cursor-pointer whitespace-nowrap ${
+            className={`px-3.5 py-1.5 font-sans font-medium text-[12px] tracking-[0.06em] tabular-nums transition-colors cursor-pointer whitespace-nowrap ${
               active
                 ? 'bg-[#D7AD6B] text-[#1C352D]'
                 : 'text-[#FBF7F1]/80 hover:text-[#FBF7F1]'
