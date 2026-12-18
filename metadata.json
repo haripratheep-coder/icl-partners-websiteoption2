@@ -1,0 +1,6 @@
+{
+  "name": "ICL Partners",
+  "description": "Value Creation Partners — Build a business you would love to buy.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
